@@ -3,8 +3,8 @@
 **Self-Correcting Orchestrator Optimizing Batch Yield**
 
 A GPU is rated at trillions of calculations a second, but real AI training gets far less. Chips wait for memory, slow
-their own clock when they get hot, and every GPU in a group waits for the slowest one. On a few mismatched machines it
-gets worse: one runs hot, one sits on a slow link, one sometimes crashes, and the whole training run stalls.
+their own clock when they get hot, and every GPU in a group waits for the slowest one. Even identical GPUs don't behave
+identically: one sits in a hotter spot, one shares a slower link, one sometimes crashes, and the whole training run stalls.
 
 SCOOBY keeps that training running, using two agents:
 
