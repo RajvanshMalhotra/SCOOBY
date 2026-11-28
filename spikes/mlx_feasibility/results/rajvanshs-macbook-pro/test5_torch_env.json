@@ -1,0 +1,15 @@
+{
+  "host": "rajvanshs-macbook-pro",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5",
+  "time": "2026-10-28T14:26:58",
+  "system": "Darwin",
+  "machine": "arm64",
+  "torch_version": "2.14.1",
+  "cuda_available": false,
+  "distributed_available": true,
+  "gloo_available": true,
+  "transformers_error": "ModuleNotFoundError(\"No module named 'transformers'\")",
+  "peft_error": "ModuleNotFoundError(\"No module named 'peft'\")",
+  "bitsandbytes_error": "ModuleNotFoundError(\"No module named 'bitsandbytes'\")"
+}

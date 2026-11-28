@@ -1,0 +1,31 @@
+<!doctype html><meta charset='utf-8'>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#F2F4F6;--ink:#0F1A24;--muted:#556270;--rule:#CFD7DF;--card:#FFFFFF;
+--blue:#2a78d6;--orange:#eb6834;--ok:#1baf7a;--slow:#d99400;--dead:#e34948;--off:#9AA4AE;
+--display:'Instrument Sans',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box}html,body{margin:0;width:1920px;height:1080px;overflow:hidden}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:34px;line-height:1.4}
+.s{position:absolute;inset:0;padding:96px 120px 80px;display:flex;flex-direction:column;gap:40px}
+.eyebrow{font-family:var(--mono);font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+h1{font-family:var(--display);font-weight:700;font-size:96px;line-height:1.02;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h2{font-family:var(--display);font-weight:700;font-size:68px;line-height:1.06;margin:0;letter-spacing:-.015em;text-wrap:balance;max-width:1500px}
+p{margin:0;max-width:1400px}.muted{color:var(--muted)}
+.foot{position:absolute;left:120px;right:120px;bottom:56px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:22px;color:var(--muted);border-top:2px solid var(--rule);padding-top:20px}
+.row{display:flex;gap:32px}.card{background:var(--card);border:2px solid var(--rule);border-radius:10px;padding:36px 40px;flex:1;display:flex;flex-direction:column;gap:14px}
+.card h3{font-family:var(--display);font-size:40px;margin:0}.card .k{font-family:var(--mono);font-size:24px;color:var(--muted)}
+.mono{font-family:var(--mono)}.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;font-size:32px;width:100%}th{font-family:var(--mono);font-size:22px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;font-weight:500;padding:0 24px 16px 0;border-bottom:2px solid var(--ink)}
+td{padding:18px 24px 18px 0;border-bottom:2px solid var(--rule);vertical-align:top}td.n{font-family:var(--mono);text-align:right}th.n{text-align:right}
+.pill{display:inline-block;font-family:var(--mono);font-size:22px;padding:4px 14px;border-radius:999px;border:2px solid currentColor}
+.flow{display:flex;align-items:stretch;gap:0}.step{flex:1;background:var(--card);border:2px solid var(--rule);padding:30px 28px;display:flex;flex-direction:column;gap:10px}
+.step+.step{border-left:none}.step b{font-family:var(--display);font-size:40px}.step span{font-size:26px;color:var(--muted)}
+.arrow{font-family:var(--mono);color:var(--blue)}
+</style>
+<body><div class="s"><div class="eyebrow">Real laptops</div>
+<h2>We measured training on the real Mac.</h2>
+<table><tr><th>AI model size</th><th class="n">Word pieces per second</th><th class="n">Memory used</th></tr>
+<tr><td>Small (0.5 billion)</td><td class="n">874</td><td class="n">1.3 GB</td></tr>
+<tr><td><b>Medium (1.5 billion)</b></td><td class="n">109</td><td class="n">2.3 GB</td></tr>
+<tr><td>Large (3 billion)</td><td class="n">4</td><td class="n">3.3 GB, runs out with apps open</td></tr></table>
+<p class="muted">The Windows laptops and the Wi-Fi are not measured yet.</p></div><div class="foot"><span>Keeping three laptops training</span><span>10 / 12</span></div></body>

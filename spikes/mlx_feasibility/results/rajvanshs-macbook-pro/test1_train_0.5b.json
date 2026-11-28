@@ -1,0 +1,26 @@
+{
+  "host": "rajvanshs-macbook-pro",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.11.17",
+  "time": "2026-10-26T00:56:07",
+  "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+  "batch": 1,
+  "seq": 256,
+  "steps": 10,
+  "lora": {
+    "rank": 8,
+    "scale": 20.0,
+    "dropout": 0.0
+  },
+  "lora_layers": 16,
+  "device": "Device(gpu, 0)",
+  "load_s": 4.4,
+  "trainable_params": 2932736,
+  "ok": true,
+  "step_s_median": 0.293,
+  "tokens_per_s": 873.6,
+  "peak_memory_gb": 1.301,
+  "loss_first": 13.3218,
+  "loss_last": 1.0453,
+  "loss_went_down": true
+}

@@ -1,0 +1,27 @@
+<!doctype html><meta charset='utf-8'>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#F2F4F6;--ink:#0F1A24;--muted:#556270;--rule:#CFD7DF;--card:#FFFFFF;
+--blue:#2a78d6;--orange:#eb6834;--ok:#1baf7a;--slow:#d99400;--dead:#e34948;--off:#9AA4AE;
+--display:'Instrument Sans',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box}html,body{margin:0;width:1920px;height:1080px;overflow:hidden}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:34px;line-height:1.4}
+.s{position:absolute;inset:0;padding:96px 120px 80px;display:flex;flex-direction:column;gap:40px}
+.eyebrow{font-family:var(--mono);font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+h1{font-family:var(--display);font-weight:700;font-size:96px;line-height:1.02;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h2{font-family:var(--display);font-weight:700;font-size:68px;line-height:1.06;margin:0;letter-spacing:-.015em;text-wrap:balance;max-width:1500px}
+p{margin:0;max-width:1400px}.muted{color:var(--muted)}
+.foot{position:absolute;left:120px;right:120px;bottom:56px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:22px;color:var(--muted);border-top:2px solid var(--rule);padding-top:20px}
+.row{display:flex;gap:32px}.card{background:var(--card);border:2px solid var(--rule);border-radius:10px;padding:36px 40px;flex:1;display:flex;flex-direction:column;gap:14px}
+.card h3{font-family:var(--display);font-size:40px;margin:0}.card .k{font-family:var(--mono);font-size:24px;color:var(--muted)}
+.mono{font-family:var(--mono)}.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;font-size:32px;width:100%}th{font-family:var(--mono);font-size:22px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;font-weight:500;padding:0 24px 16px 0;border-bottom:2px solid var(--ink)}
+td{padding:18px 24px 18px 0;border-bottom:2px solid var(--rule);vertical-align:top}td.n{font-family:var(--mono);text-align:right}th.n{text-align:right}
+.pill{display:inline-block;font-family:var(--mono);font-size:22px;padding:4px 14px;border-radius:999px;border:2px solid currentColor}
+.flow{display:flex;align-items:stretch;gap:0}.step{flex:1;background:var(--card);border:2px solid var(--rule);padding:30px 28px;display:flex;flex-direction:column;gap:10px}
+.step+.step{border-left:none}.step b{font-family:var(--display);font-size:40px}.step span{font-size:26px;color:var(--muted)}
+.arrow{font-family:var(--mono);color:var(--blue)}
+</style>
+<body><div class="s"><div class="eyebrow">A surprise from the real numbers</div>
+<h2>On slow Wi-Fi, one laptop alone beats all three together.</h2><div class="row" style="gap:40px;font-size:28px"><span><svg width="26" height="26"><rect width="26" height="26" rx="4" fill="#2a78d6"/></svg> Computing</span><span><svg width="26" height="26"><rect width="26" height="26" rx="4" fill="#eb6834"/></svg> Sending 20 MB of updates over 5 MB/s Wi-Fi</span><span class="muted">seconds per training step · lower is better</span></div><svg width="1680" height="350" viewBox="0 0 1680 350"><text x="0" y="74" font-family="Instrument Sans" font-weight="600" font-size="34" fill="var(--ink)">1 NVIDIA laptop alone</text><rect x="470" y="40" width="804.0" height="52" rx="4" fill="var(--blue)"/><text x="1296.0" y="78" font-family="IBM Plex Mono" font-size="32" fill="var(--ink)">6.4 s</text><text x="0" y="194" font-family="Instrument Sans" font-weight="600" font-size="34" fill="var(--ink)">2 NVIDIA laptops</text><rect x="470" y="160" width="400.9918112063963" height="52" rx="4" fill="var(--blue)"/><rect x="872.9918112063963" y="160" width="504.06249999999994" height="52" rx="4" fill="var(--orange)"/><text x="1397.0543112063963" y="198" font-family="IBM Plex Mono" font-size="32" fill="var(--ink)">7.3 s</text><text x="0" y="314" font-family="Instrument Sans" font-weight="600" font-size="34" fill="var(--ink)">All 3 (with the Mac)</text><rect x="470" y="280" width="342.0209164717215" height="52" rx="4" fill="var(--blue)"/><rect x="814.0209164717214" y="280" width="672.0833333333333" height="52" rx="4" fill="var(--orange)"/><text x="1506.1042498050547" y="318" font-family="IBM Plex Mono" font-size="32" fill="var(--ink)">8.1 s</text></svg>
+<p>Three laptops only win when Wi-Fi is faster than about <b class="num">7 MB/s</b>. <span class="muted">The Windows speed and Wi-Fi speed here are still guesses.</span></p></div><div class="foot"><span>Keeping three laptops training</span><span>11 / 12</span></div></body>

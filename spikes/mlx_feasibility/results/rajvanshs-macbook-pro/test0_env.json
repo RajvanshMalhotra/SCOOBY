@@ -1,0 +1,13 @@
+{
+  "host": "rajvanshs-macbook-pro",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.11.17",
+  "time": "2026-10-26T00:46:51",
+  "system": "Darwin",
+  "machine": "arm64",
+  "mlx_version": "0.32.4",
+  "default_device": "Device(gpu, 0)",
+  "gpu_matmul_ok": true,
+  "mlx_lm_version": "0.32.2",
+  "ram_gb": 8.6
+}

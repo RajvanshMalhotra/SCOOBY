@@ -1,0 +1,11 @@
+{
+  "note": "3B retry stopped by hand after 3 of 6 steps: swapping with other apps open",
+  "model": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "ok": false,
+  "step_s": [
+    3.02,
+    24.45,
+    57.42
+  ],
+  "swap_used_gb_before": 6.2
+}
