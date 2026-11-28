@@ -10,9 +10,9 @@ SCOOBY keeps that training running, using two agents:
 
 - **Recovery agent.** It watches every GPU against its own normal speed. When one slows down or crashes, it decides
   whether to wait, move work away, or take that GPU out and bring it back later. It is trained with reinforcement
-  learning in a simulator built from real GPU measurements.
-- **Kernel agent.** It finds slow, memory-bound GPU code and writes faster kernels, and checks every change against
-  the original so the results stay correct.
+  learning in a simulator. Next, we rebuild that simulator from real GPU measurements.
+- **Kernel agent (next).** It will find slow, memory-bound GPU code and write faster kernels, and check every change
+  against the original so the results stay correct.
 
 Final-year B.Tech project, NIT Kurukshetra.
 
